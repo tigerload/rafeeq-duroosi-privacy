@@ -1,128 +1,152 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="سياسة الخصوصية لتطبيق رفيق دروسي لتنظيم الدروس والمواعيد والتنبيهات.">
-<title>سياسة الخصوصية | رفيق دروسي</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="سياسة الخصوصية لتطبيق رفيق دروسي">
+  <title>سياسة الخصوصية | رفيق دروسي</title>
 
-<style>
-:root {
-  color-scheme: light dark;
-  --bg: #f4f7fb;
-  --card: #ffffff;
-  --ink: #182638;
-  --muted: #52647a;
-  --accent: #176b75;
-  --line: #dce5ed;
-}
+  <style>
+    :root {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      color: #17263d;
+      background: #f4f7fb;
+    }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #101a24;
-    --card: #192633;
-    --ink: #edf3f8;
-    --muted: #b6c5d2;
-    --accent: #79d1d6;
-    --line: #334657;
-  }
-}
+    * {
+      box-sizing: border-box;
+    }
 
-* {
-  box-sizing: border-box;
-}
+    body {
+      margin: 0;
+      line-height: 1.95;
+    }
 
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: Tahoma, Arial, sans-serif;
-  line-height: 1.9;
-}
+    header {
+      background: #17345c;
+      color: white;
+      padding: 2.8rem 1rem;
+      text-align: center;
+    }
 
-main {
-  max-width: 850px;
-  margin: 36px auto;
-  padding: 0 16px 42px;
-}
+    header h1 {
+      font-size: clamp(1.65rem, 4vw, 2.4rem);
+      margin: 0;
+    }
 
-.hero {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  padding: 30px 32px;
-  margin-bottom: 18px;
-  border-top: 5px solid var(--accent);
-}
+    header p {
+      margin: 0.25rem 0;
+    }
 
-h1 {
-  font-size: clamp(1.6rem, 4vw, 2.3rem);
-  margin: 0 0 8px;
-}
+    header .date {
+      color: #d7e7ff;
+      font-size: 0.92rem;
+    }
 
-h2 {
-  font-size: 1.2rem;
-  color: var(--accent);
-  margin: 0 0 10px;
-}
+    main {
+      max-width: 880px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
 
-p {
-  margin: 8px 0;
-}
+    article {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: clamp(1.2rem, 4vw, 2.5rem);
+      box-shadow: 0 5px 22px #17263d0b;
+    }
 
-section {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 15px;
-  padding: 22px 28px;
-  margin: 12px 0;
-}
+    section + section {
+      border-top: 1px solid #e8edf4;
+      margin-top: 1.4rem;
+      padding-top: 1.2rem;
+    }
 
-ul {
-  padding-right: 24px;
-  margin: 8px 0;
-}
+    h2 {
+      color: #155c9c;
+      font-size: 1.2rem;
+      margin: 0 0 0.5rem;
+    }
 
-li {
-  margin: 4px 0;
-}
+    p {
+      margin: 0.45rem 0 1rem;
+    }
 
-.muted {
-  color: var(--muted);
-}
+    ul {
+      padding-right: 1.5rem;
+      margin: 0.4rem 0 1rem;
+    }
 
-a {
-  color: var(--accent);
-  overflow-wrap: anywhere;
-}
+    li {
+      margin: 0.3rem 0;
+    }
 
-footer {
-  text-align: center;
-  color: var(--muted);
-  font-size: .9rem;
-  padding: 18px;
-}
+    a {
+      color: #075aa7;
+      overflow-wrap: anywhere;
+    }
 
-@media (max-width: 480px) {
-  main {
-    margin: 12px auto;
-  }
+    footer {
+      text-align: center;
+      color: #53647b;
+      font-size: 0.93rem;
+      padding: 1.5rem 1rem 2.5rem;
+    }
 
-  .hero, section {
-    padding: 19px 17px;
-  }
-}
-</style>
+    @media (max-width: 480px) {
+      main {
+        margin: 1rem auto;
+      }
+
+      article {
+        border-radius: 12px;
+      }
+
+      header {
+        padding: 2rem 1rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      header {
+        background: white;
+        color: #17263d;
+        padding: 1rem;
+      }
+
+      header .date {
+        color: #53647b;
+      }
+
+      article {
+        box-shadow: none;
+        border: 0;
+      }
+
+      main {
+        margin: 0;
+        max-width: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
-<main>
 
-<header class="hero">
+<header>
   <h1>سياسة الخصوصية</h1>
-  <p><strong>تطبيق رفيق دروسي</strong></p>
-  <p class="muted">آخر تحديث: 16 ديسمبر 2026</p>
+  <p>تطبيق رفيق دروسي</p>
+  <p class="date">آخر تحديث: 26 ديسمبر 2026</p>
 </header>
+
+<main>
+<article>
 
 <section>
   <h2>مقدمة</h2>
@@ -137,6 +161,7 @@ footer {
 
 <section>
   <h2>البيانات المستخدمة</h2>
+
   <p>قد يُدخل المستخدم بيانات لتنظيم عمله، ومنها:</p>
 
   <ul>
@@ -149,7 +174,7 @@ footer {
     </li>
     <li>
       إعدادات التطبيق، مثل أوقات التدريس
-      والمظهر ونغمة التنبيه.
+      والمظهر ونغمة التنبيه ووضع التنبيه.
     </li>
   </ul>
 
@@ -165,11 +190,15 @@ footer {
   <p>
     تُحفظ بيانات الدروس والسجل والإعدادات محليًا
     على جهاز المستخدم.
+  </p>
 
+  <p>
     لا يتطلب التطبيق إنشاء حساب أو تسجيل الدخول،
     ولا يرسل هذه البيانات تلقائيًا إلى المطور
     للتخزين أو التحليل.
+  </p>
 
+  <p>
     ولا يستخدم خدمات إعلانات أو تحليلات خارجية
     في النسخة الحالية.
   </p>
@@ -181,14 +210,32 @@ footer {
   <p>
     يستخدم التطبيق إمكانات نظام Android لعرض الإشعارات
     وجدولة تذكيرات المواعيد.
+  </p>
 
+  <p>
     وقد يطلب إذن الإشعارات وإذن المنبهات الدقيقة
     بحسب إصدار النظام.
+    يمكن للمستخدم إدارة هذه الصلاحيات من إعدادات الجهاز.
+  </p>
 
-    يمكن للمستخدم إدارة هذه الصلاحيات
-    من إعدادات الجهاز.
-
+  <p>
     وتُستخدم بيانات الموعد لتشغيل التذكير المطلوب فقط.
+  </p>
+
+  <p>
+    يمكن للمستخدم اختيار أحد أنماط التنبيه التالية:
+  </p>
+
+  <ul>
+    <li>نغمة من الجهاز مع اهتزاز.</li>
+    <li>اهتزاز فقط دون صوت.</li>
+    <li>إشعار صامت دون صوت أو اهتزاز.</li>
+  </ul>
+
+  <p>
+    كما يمكن إيقاف التنبيهات من إعدادات التطبيق.
+    ويختلف وضع الإشعار الصامت عن إيقاف التنبيهات؛
+    إذ يستمر ظهور الإشعار في الوضع الصامت.
   </p>
 </section>
 
@@ -198,20 +245,26 @@ footer {
   <p>
     يتيح التطبيق تصدير نسخة احتياطية من بياناته
     واستعادتها يدويًا.
+  </p>
 
+  <p>
     يختار المستخدم مكان حفظ الملف،
     وعند مشاركته يختار بنفسه التطبيق أو الخدمة
-    التي يستقبلها.
+    التي تستقبله.
+  </p>
 
+  <p>
     لا تُرسل النسخة الاحتياطية إلى المطور تلقائيًا.
   </p>
 
   <p>
     تم تعطيل النسخ الاحتياطي التلقائي لبيانات التطبيق
     عبر Android Auto Backup ونقل بيانات التطبيق
-    تلقائيًا بين الأجهزة من خلال قواعد استخراج البيانات
-    الخاصة بالتطبيق.
+    تلقائيًا بين الأجهزة من خلال قواعد استخراج
+    البيانات الخاصة بالتطبيق.
+  </p>
 
+  <p>
     لذلك يُنصح بحفظ نسخة احتياطية يدوية
     في مكان آمن خارج الجهاز؛ فقد يؤدي فقد الجهاز
     أو حذف التطبيق دون نسخة محفوظة إلى فقد البيانات.
@@ -231,10 +284,11 @@ footer {
     لا يبيع المطور بيانات المستخدم،
     ولا يشارك بيانات الطلاب أو الدروس أو المواعيد
     مع جهات خارجية لأغراض إعلانية أو تجارية.
+  </p>
 
-    أي مشاركة لملف النسخة الاحتياطية
-    تتم بمبادرة المستخدم ومن خلال وجهة
-    يختارها بنفسه.
+  <p>
+    أي مشاركة لملف النسخة الاحتياطية تتم بمبادرة
+    المستخدم ومن خلال وجهة يختارها بنفسه.
   </p>
 </section>
 
@@ -244,19 +298,44 @@ footer {
   <p>
     يمكن للمستخدم حذف الدروس والمواعيد والسجلات
     وفق الخيارات المتاحة داخل التطبيق.
-
-    كما يتيح خيار «إعادة ضبط التطبيق»
-    حذف بيانات التطبيق وإعداداته المحلية،
-    بما فيها سجل الحصص،
-    والعودة إلى حالة أول تشغيل.
   </p>
 
   <p>
-    لا يؤدي حذف البيانات من داخل التطبيق
-    إلى حذف ملفات النسخ الاحتياطي
-    التي سبق للمستخدم حفظها خارجه؛
+    كما يتيح خيار «إعادة ضبط التطبيق» حذف بيانات
+    التطبيق وإعداداته المحلية، بما فيها سجل الحصص،
+    والعودة إلى حالة أول تشغيل.
+  </p>
 
-    ويتولى المستخدم إدارتها وحذفها
+  <h2>بدء عام دراسي جديد</h2>
+
+  <p>
+    تتيح ميزة «بدء عام دراسي جديد» حذف بيانات
+    العام الدراسي السابق، بما يشمل:
+  </p>
+
+  <ul>
+    <li>جدول الدروس والمواعيد الأسبوعية.</li>
+    <li>الاستثناءات والتعديلات المؤقتة.</li>
+    <li>الحصص الإضافية والحصص لمرة واحدة.</li>
+    <li>سجل الحصص التاريخي.</li>
+    <li>التنبيهات المرتبطة بالمواعيد المحذوفة.</li>
+  </ul>
+
+  <p>
+    مع الاحتفاظ باسم المعلم وإعداداته الشخصية،
+    وأوقات التدريس المتاحة، والمظهر،
+    وإعدادات التنبيه والنغمة المختارة.
+  </p>
+
+  <p>
+    تُنفّذ العملية يدويًا بعد تأكيد صريح من المستخدم،
+    مع إتاحة حفظ نسخة احتياطية اختيارية قبل الحذف.
+  </p>
+
+  <p>
+    لا يؤدي حذف البيانات من داخل التطبيق إلى حذف
+    ملفات النسخ الاحتياطي التي سبق للمستخدم
+    حفظها خارجه؛ ويتولى المستخدم إدارتها وحذفها
     من مواقع التخزين التي اختارها.
   </p>
 </section>
@@ -265,63 +344,12 @@ footer {
   <h2>خدمات الطرف الثالث</h2>
 
   <p>
-    لا يعتمد التطبيق في نسخته الحالية
-    على حسابات مستخدمين أو خدمة سحابية
-    تابعة للمطور لحفظ الدروس.
-
-    ويستخدم وظائف نظام Android اللازمة
-    للإشعارات واختيار الملفات والنغمات
-    ومشاركة النسخ الاحتياطية عند طلب المستخدم.
-  </p>
-</section>
-
-<section>
-  <h2>خصوصية الأطفال</h2>
-
-  <p>
-    التطبيق مخصص للمعلمين لتنظيم أعمالهم،
-    وليس موجهًا للأطفال لاستخدامه بصورة مستقلة.
-
-    قد يُدخل المعلم أسماء طلاب ضمن بياناته المحلية،
-    ويظل مسؤولًا عن اختيار البيانات التي يسجلها
-    وحماية ملفات النسخ التي يصدرها.
-  </p>
-</section>
-
-<section>
-  <h2>تحديثات السياسة</h2>
-
-  <p>
-    قد تُحدّث هذه السياسة إذا تغيرت وظائف التطبيق
-    أو طريقة التعامل مع البيانات.
-
-    وسيُنشر النص المحدّث في هذه الصفحة
-    مع تغيير تاريخ آخر تحديث.
-  </p>
-</section>
-
-<section>
-  <h2>التواصل</h2>
-
-  <p>
-    للاستفسارات المتعلقة بالتطبيق أو الخصوصية:
+    لا يعتمد التطبيق في نسخته الحالية على حسابات
+    مستخدمين أو خدمة سحابية تابعة للمطور
+    لحفظ الدروس.
   </p>
 
   <p>
-    <a href="mailto:rafeeqapps.om@gmail.com">
-      rafeeqapps.om@gmail.com
-    </a>
-  </p>
-</section>
-
-<footer>
-  <strong>رفيق دروسي</strong>
-  <br>
-  تصميم وتطوير: سعد أبو النور عبده عبد الصمد
-  <br>
-  جميع الحقوق محفوظة © 2026
-</footer>
-
-</main>
-</body>
-</html>
+    ويستخدم وظائف نظام Android اللازمة للإشعارات
+    واختيار الملفات والنغمات ومشاركة النسخ الاحتياطية
+    عند طلب المستخدم.
